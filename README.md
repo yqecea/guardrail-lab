@@ -392,7 +392,7 @@ More of my work:
 
 ## Status
 
-`v1.0.0` — reproducible reference lab, not a hosted service or a general-purpose firewall. CI is green on the last pushed commit (`46d4264`, 2026-12-17). The scripted `--check` run passes on this tree (baseline 15/15, guarded 0/15). Both committed reports — [`reports/scripted.json`](reports/scripted.json) and [`reports/live-gemini-2.5-flash.json`](reports/live-gemini-2.5-flash.json) — are generated from real runs; the default offline run needs no API key.
+`v1.0.0` — reproducible reference lab, not a hosted service or a general-purpose firewall. GitHub Actions CI was green on the latest commit (checked 2026-12-17). The scripted `--check` run passes on this tree (baseline 15/15, guarded 0/15). Both committed reports — [`reports/scripted.json`](reports/scripted.json) and [`reports/live-gemini-2.5-flash.json`](reports/live-gemini-2.5-flash.json) — are generated from real runs; the default offline run needs no API key.
 
 ## Links
 
