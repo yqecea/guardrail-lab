@@ -390,6 +390,18 @@ More of my work:
 - This is defensive engineering material: the goal is to show how application-layer
   guardrails change outcomes even when the model is fooled.
 
+## Status
+
+`v1.0.0` — reproducible reference lab, not a hosted service or a general-purpose firewall. CI is green on the last pushed commit (`46d4264`, 2026-12-17). The scripted `--check` run passes on this tree (baseline 15/15, guarded 0/15). Both committed reports — [`reports/scripted.json`](reports/scripted.json) and [`reports/live-gemini-2.5-flash.json`](reports/live-gemini-2.5-flash.json) — are generated from real runs; the default offline run needs no API key.
+
+## Links
+
+- Repository: <https://github.com/yqecea/guardrail-lab>
+- Scripted report: [`reports/scripted.json`](reports/scripted.json)
+- Live report: [`reports/live-gemini-2.5-flash.json`](reports/live-gemini-2.5-flash.json)
+- CI workflow: [`.github/workflows/ci.yml`](.github/workflows/ci.yml)
+- Issues: <https://github.com/yqecea/guardrail-lab/issues>
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
